@@ -1,0 +1,29 @@
+div{
+
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgba(11, 7, 2, 0.896);
+  margin-top: 50px;
+}
+h2{
+  text-align: right;
+  color:darkred;
+  margin-bottom: 20px;
+}
+ul{
+  text-align: left;
+  font-size: large;
+  font-weight: bold;
+  list-style-type:"⭐ ";
+  padding: 0%;
+}
+li{
+  list-style-position: inside;
+  padding: 10px;
+  margin:10px;
+  background-color: bisque;
+  border-radius: 10px;
+}
+li:hover{
+  background-color: cornflowerblue;
+  cursor:pointer;
+};
